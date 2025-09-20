@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Post 001 — A Simple Intro",
+    "date": "Jan 1, 2025",
+    "time": "3 min read",
+    "shortExcerpt": "This is a short excerpt for homepage card.",
+    "longExcerpt": "This is a longer excerpt for category/all posts pages.",
+    "file": "posts/post-001.html",
+    "category": "faith"
+  },
+  {
+    "title": "Post 002 — Next Steps",
+    "date": "Jan 5, 2025",
+    "time": "4 min read",
+    "shortExcerpt": "Quick summary for post 002.",
+    "longExcerpt": "Longer excerpt for category/all posts pages.",
+    "file": "posts/post-002.html",
+    "category": "social"
+  },
+  {
+    "title": "Post 003 — Coming Soon",
+    "date": "Jan 10, 2025",
+    "time": "2 min read",
+    "shortExcerpt": "Short preview for post 003.",
+    "longExcerpt": "Detailed excerpt for category/all posts pages.",
+    "file": "posts/post-003.html",
+    "category": "worldview"
+  },
+  {
+    "title": "Post 004 — Coming Soon",
+    "date": "Jan 15, 2025",
+    "time": "2 min read",
+    "shortExcerpt": "Short preview for post 004.",
+    "longExcerpt": "Detailed excerpt for category/all posts pages.",
+    "file": "posts/post-004.html",
+    "category": "worldview"
+  },
+  {
+    "title": "Post 005 — Coming Soon",
+    "date": "Jan 20, 2025",
+    "time": "2 min read",
+    "shortExcerpt": "Short preview for post 005.",
+    "longExcerpt": "Detailed excerpt for category/all posts pages.",
+    "file": "posts/post-005.html",
+    "category": "worldview"
+  },
+  {
+    "title": "Post 006 — Coming Soon",
+    "date": "Jan 25, 2025",
+    "time": "2 min read",
+    "shortExcerpt": "Short preview for post 006.",
+    "longExcerpt": "Detailed excerpt for category/all posts pages.",
+    "file": "posts/post-006.html",
+    "category": "worldview"
+  }
+]
